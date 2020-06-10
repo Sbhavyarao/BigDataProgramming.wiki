@@ -41,10 +41,9 @@ The following steps were performed to complete the exercise
 
 7.  Create a new text file and load it into hdfs.Combined all the files.
 
-    ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/ICP1/images/6.PNG)
+    ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/ICP1/images/8.PNG)
 
 
-    ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/ICP1/images/7.PNG)
 
 
 Learning Outcomes
