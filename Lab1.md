@@ -196,5 +196,3 @@ Load data into the table.
 
 
 
-
-
