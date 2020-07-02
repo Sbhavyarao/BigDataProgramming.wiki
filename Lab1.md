@@ -246,3 +246,10 @@ Load data into the table.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.18.46%20PM.png)
 
+
+
+### Team members wiki:
+
+https://github.com/bharaniy/BigDataProgramming/wiki/Project-based-Exam-1
+
+https://github.com/sahithyagadde/Big-Data-Programming/wiki/Lab-1
