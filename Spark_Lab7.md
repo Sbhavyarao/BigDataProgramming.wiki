@@ -20,12 +20,12 @@ Bayes’ Theorem provides a way that we can calculate the probability of a hypot
 
 
 
- ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/1.a.1)
+ ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/1.a.1.PNG)
 
 
 
 
- ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/1.a.2)
+ ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/1.a.2.PNG)
 
 
 
@@ -34,7 +34,7 @@ Bayes’ Theorem provides a way that we can calculate the probability of a hypot
 
 
 
-![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/1.b)
+![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/1.b.PNG)
 
 
 
@@ -42,12 +42,12 @@ Bayes’ Theorem provides a way that we can calculate the probability of a hypot
 
 
 
- ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/1.b.1)
+ ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/1.b.1.PNG)
 
 
 
 
- ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/1.b.2)
+ ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/1.b.2.PNG)
 
 
 
@@ -64,12 +64,12 @@ Bayes’ Theorem provides a way that we can calculate the probability of a hypot
 
 
 
- ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/1.c.1)
+ ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/1.c.1.PNG)
 
 
 
 
- ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/1.c.2)
+ ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/1.c.2.PNG)
 
 
 
@@ -82,7 +82,7 @@ k-means clustering is a method of vector quantification, originally from signal 
 k-means clustering aims to partition n observations into k clusters in which each observation belongs to the cluster with the nearest mean, serving as a prototype of the cluster. This results in a partitioning of the data space into Voronoi cells.
 
 
-![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/2)
+![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/2.PNG)
 
 
 
@@ -90,12 +90,12 @@ k-means clustering aims to partition n observations into k clusters in which eac
 
 
 
- ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/2.1)
+ ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/2.1.PNG)
 
 
 
 
- ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/2.2)
+ ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/2.2.PNG)
 
 
 
@@ -108,7 +108,7 @@ k-means clustering aims to partition n observations into k clusters in which eac
 In statistics, linear regression is a linear approach to modeling the relationship between a scalar response (or dependent variable) and one or more explanatory variables (or independent variables). The case of one explanatory variable is called simple linear regression
 
 
-![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/3.a)
+![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/3.a.PNG)
 
 
 
@@ -116,17 +116,17 @@ In statistics, linear regression is a linear approach to modeling the relationsh
 
 
 
- ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/3.a.1)
+ ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/3.a.1.PNG)
 
 
 
 
- ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/3.a.2)
+ ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/3.a.2.PNG)
 
 
 
 
- ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/3.a.3)
+ ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/3.a.3.PNG)
 
 
 
@@ -137,7 +137,7 @@ Logistic regression is a statistical model that in its basic form uses a logisti
 
 
 
-![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/3.b)
+![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/3.b.PNG)
 
 
 
@@ -145,12 +145,12 @@ Logistic regression is a statistical model that in its basic form uses a logisti
 
 
 
- ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/3.b.1)
+ ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/3.b.1.PNG)
 
 
 
 
- ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/3.b.2)
+ ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Module2/ICP_7/Images/3.b.2.PNG)
 
 
 
